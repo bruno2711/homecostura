@@ -1,0 +1,26 @@
+﻿cliente;peca;servico;quantidade;valor/peça;valortotal;gasto;data_recebimento;data_entrega;data_pagamento;status
+Joice;Fralda;Bainha Fralda;8;15;120;0;2025-09-30;2025-09-30;;Não pago
+Nathalia;Calça;Traveti no passante;1;10;10;0;2025-09-30;2025-09-30;;Pago
+Carla;Calça;Bainha simples;1;30;30;0;2025-09-30;2025-09-30;;Pago
+Carla;Calça;Ajuste de cós jeans;3;40;120;0;2025-09-30;2025-09-30;;Pago
+Carla;Calça;Bainha Jeans;1;35;35;0;2025-09-30;2025-09-30;;Pago
+Carla;Calça;Ajuste de cós;1;30;30;0;2025-09-30;2025-09-30;;Pago
+Carla;Calça;Bainha Jeans;1;35;35;0;2025-09-30;2025-09-30;;Pago
+Carla;Calça;Bainha simples;1;30;30;0;2025-09-30;2025-09-30;;Pago
+Carla;Calça;Bainha simples;1;30;30;0;2025-09-30;2025-09-30;;Pago
+Sara;Calça;Elastico;4;28.75;115;0;2025-09-30;2025-09-30;;Pago
+Sara;Blusa;Ajuste de decote;1;25;25;0;2025-09-30;2025-09-30;;Pago
+Evelise;Saia;Montagem Saia;12;18;216;0;2025-09-30;2025-09-30;;Pago
+Evelise;Vestido;Montagem Vestido Couro;49;25;1225;0;2025-09-30;2025-09-30;;Pago
+Jader;Calça;Ajuste de perna;2;20;40;0;2025-09-29;;;Pago
+yasmim;calça;Ajuste de cós;1;30;30;0;2025-09-29;2025-09-30;;Pago
+yasmim;calca;ziper;1;30;30;0;2025-09-29;2025-09-30;;Pago
+Evelise;Vestido;Montagem Vestido Crepe;19;30;570;0;2025-10-03;;;Não pago
+Andreia;Calca;ajuste simples;2;35;70;0;2025-10-02;;;Não pago
+Andreia;Blusa;ajuste simples;1;35;35;0;2025-10-02;;;Não pago
+Freelancer;;;;;700;;;;2025-10-10;Não pago
+Wal;Camisa;Ajuste de cós;1;30;30;0;2026-04-06;;;Não pago
+Bruno;Calça;Ajuste de decote;3;25;75;0;2026-04-06;;;Não pago
+Teste;Calca;Bainha simples;2;30;60;0;2026-04-06;;;Não pago
+asd;dasdas;Bainha simples;50;30;1500;0;2026-04-06;;;Não pago
+sad;asd;Ajuste de cós jeans;1;40;40;0;2026-04-06;;;Não pago
